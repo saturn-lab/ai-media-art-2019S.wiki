@@ -1,10 +1,7 @@
 Welcome to the ai-media-art-2019S wiki!
 
-= Art Media=
-
-==AI ==
+=Art Media=
+==AI==
 #Day1
 
 #Day2
-
-===AI2===
