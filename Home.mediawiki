@@ -4,7 +4,7 @@ Welcome to the ai-media-art-2019S wiki!
 ==AI==
 
 [AI-Media]
-
+[Q: What is artificial intelligence?]
 #Day1
 
 #Day2
