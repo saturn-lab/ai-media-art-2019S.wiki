@@ -6,7 +6,7 @@ Welcome to the ai-media-art-2019S wiki!
 
 [[AI-Media]]   
 
-[Question: What is [[artificial intelligence?]]]
+Question: What is [[artificial intelligence?]]
 
 #Day1
 #Day2
